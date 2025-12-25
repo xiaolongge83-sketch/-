@@ -1,0 +1,7 @@
+{
+  "name": "大理电脑工坊 - 线下咨询预约",
+  "description": "专业电脑组装、升级、维护咨询平台。提供参考报价及大理州内上门预约服务，所有结算均在线下进行。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
